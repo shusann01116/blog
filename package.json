@@ -35,7 +35,7 @@
     "oxlint-tsgolint": "7.0.2008",
     "pagefind": "1.6.0",
     "postcss": "8.5.35",
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3"
   },
